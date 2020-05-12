@@ -222,7 +222,7 @@ func position(symbol: String) -> AnyPublisher<Position, Error>
 Closes (liquidates) the account’s open position for the given `symbol`. Works for both long and short positions.
 
 ``` swift
-func closePosition(symbol: String) -> AnyPublisher<Position, Error>
+func closePosition(symbol: String) -> AnyPublisher<Order, Error>
 ```
 
 </dd>
@@ -344,5 +344,5 @@ If an order is no longer cancelable, the server will respond with status 500 and
 Closes (liquidates) the account’s open position for the given `symbol`. Works for both long and short positions.
 
 ``` swift
-@discardableResult public func closePosition(symbol: String, _ completion: @escaping (Result<Position, Error>) -> Void) -> Cancel
+@discardableResult public func closePosition(symbol: String, _ completion: @escaping (Result<Order, Error>) -> Void) -> Cancel
 ```

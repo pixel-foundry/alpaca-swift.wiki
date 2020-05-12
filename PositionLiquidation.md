@@ -10,6 +10,14 @@ public struct PositionLiquidation: Codable, Hashable
 
 ## Properties
 
+### `symbol`
+
+Asset symbol.
+
+``` swift
+let symbol: String
+```
+
 ### `status`
 
 `200` if the position was successfully liquidated.
@@ -21,8 +29,8 @@ let status: Int
 
 ### `body`
 
-The position model.
+The market order that liquidated the position.
 
 ``` swift
-let body: Position?
+let body: Order?
 ```
