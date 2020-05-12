@@ -23,6 +23,8 @@
   - [OrderStatus](/OrderStatus)
   - [OrderStatusFilter](/OrderStatusFilter)
   - [OrderType](/OrderType)
+  - [Position](/Position)
+  - [PositionSide](/PositionSide)
   - [Quantity](/Quantity)
   - [StopLoss](/StopLoss)
   - [TakeProfit](/TakeProfit)

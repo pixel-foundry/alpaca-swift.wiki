@@ -19,8 +19,8 @@ public init(key: String, secret: String)
 
 #### Parameters
 
-  - key: API key ID
-  - secret: Secret key
+  - key: - key: API key ID
+  - secret: - secret: Secret key
 
 ## Properties
 

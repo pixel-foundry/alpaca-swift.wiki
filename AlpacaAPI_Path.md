@@ -48,6 +48,12 @@ case cancelOrder(: String)
 case cancelAllOrders
 ```
 
+### `positions`
+
+``` swift
+case positions
+```
+
 ## Properties
 
 ### `method`
