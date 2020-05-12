@@ -52,6 +52,38 @@ If an order is no longer cancelable, the server will respond with status 500 and
 </dd>
 </dl>
 
+### `positions`
+
+<dl>
+<dt><code>canImport(Combine)</code></dt>
+<dd>
+
+Retrieves a list of the account’s open positions.
+
+``` swift
+var positions: AnyPublisher<[Position], Error>
+```
+
+</dd>
+</dl>
+
+### `closeAllPositions`
+
+<dl>
+<dt><code>canImport(Combine)</code></dt>
+<dd>
+
+Closes (liquidates) all of the account’s open long and short positions.
+A response will be provided for each order that is attempted to be cancelled.
+If an order is no longer cancelable, the server will respond with status 500 and reject the request.
+
+``` swift
+var closeAllPositions: AnyPublisher<[PositionLiquidation], Error>
+```
+
+</dd>
+</dl>
+
 ### `api`
 
 ``` swift
@@ -166,6 +198,36 @@ the server will respond with status 422, and reject the request.
 </dd>
 </dl>
 
+### `position(symbol:)`
+
+<dl>
+<dt><code>canImport(Combine)</code></dt>
+<dd>
+
+Retrieves the account’s open position for the given `symbol`.
+
+``` swift
+func position(symbol: String) -> AnyPublisher<Position, Error>
+```
+
+</dd>
+</dl>
+
+### `closePosition(symbol:)`
+
+<dl>
+<dt><code>canImport(Combine)</code></dt>
+<dd>
+
+Closes (liquidates) the account’s open position for the given `symbol`. Works for both long and short positions.
+
+``` swift
+func closePosition(symbol: String) -> AnyPublisher<Position, Error>
+```
+
+</dd>
+</dl>
+
 ### `account(_:)`
 
 The account API serves important information related to an account, including account status,
@@ -250,3 +312,37 @@ Attempts to cancel all open orders.
 
 A response will be provided for each order that is attempted to be cancelled.
 If an order is no longer cancelable, the server will respond with status 500 and reject the request.
+
+### `positions(_:)`
+
+Retrieves a list of the account’s open positions.
+
+``` swift
+@discardableResult public func positions(_ completion: @escaping (Result<[Position], Error>) -> Void) -> Cancel
+```
+
+### `position(symbol:_:)`
+
+Retrieves the account’s open position for the given `symbol`.
+
+``` swift
+@discardableResult public func position(symbol: String, _ completion: @escaping (Result<Position, Error>) -> Void) -> Cancel
+```
+
+### `closeAllPositions(_:)`
+
+Closes (liquidates) all of the account’s open long and short positions.
+A response will be provided for each order that is attempted to be cancelled.
+If an order is no longer cancelable, the server will respond with status 500 and reject the request.
+
+``` swift
+@discardableResult public func closeAllPositions(_ completion: @escaping (Result<[PositionLiquidation], Error>) -> Void) -> Cancel
+```
+
+### `closePosition(symbol:_:)`
+
+Closes (liquidates) the account’s open position for the given `symbol`. Works for both long and short positions.
+
+``` swift
+@discardableResult public func closePosition(symbol: String, _ completion: @escaping (Result<Position, Error>) -> Void) -> Cancel
+```

@@ -28,6 +28,7 @@
   - [TimeInForce](TimeInForce)
   - [Position](Position)
   - [PositionSide](PositionSide)
+  - [PositionLiquidation](PositionLiquidation)
   - [Direction](Direction):
     The order of responses. Defaults to `desc`.
   - [OrderStatusFilter](OrderStatusFilter):
