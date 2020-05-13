@@ -39,7 +39,7 @@ let exchange: String
 Asset class name.
 
 ``` swift
-let assetClass: String
+let assetClass: AssetClass
 ```
 
 ### `avgEntryPrice`

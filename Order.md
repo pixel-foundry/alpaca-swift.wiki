@@ -105,7 +105,7 @@ let symbol: String
 ### `assetClass`
 
 ``` swift
-let assetClass: String
+let assetClass: AssetClass
 ```
 
 ### `qty`

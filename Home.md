@@ -12,6 +12,10 @@
     Alpaca account status values.
   - [Currency](Currency)
   - [AlpacaError](AlpacaError)
+  - [Asset](Asset)
+  - [AssetStatus](AssetStatus)
+  - [AssetClass](AssetClass)
+  - [Exchange](Exchange)
   - [Order](Order)
   - [OrderStatus](OrderStatus):
     See [Alpaca’s docs](https://alpaca.markets/docs/trading-on-alpaca/orders/#order-lifecycle) for more details.
@@ -34,6 +38,7 @@
   - [OrderStatusFilter](OrderStatusFilter):
     Order status to be queried. Defaults to `open`.
   - [Order.QueryParameters](Order_QueryParameters)
+  - [Asset.QueryParameters](Asset_QueryParameters)
   - [Alpaca](Alpaca):
     Swift API client for Alpaca’s trade API.
     Contribute on [GitHub](https://github.com/pixel-foundry/alpaca-swift).

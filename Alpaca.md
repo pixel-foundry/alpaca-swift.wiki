@@ -228,6 +228,40 @@ func closePosition(symbol: String) -> AnyPublisher<Order, Error>
 </dd>
 </dl>
 
+### `assets(queryParameters:)`
+
+<dl>
+<dt><code>canImport(Combine)</code></dt>
+<dd>
+
+The assets API serves as the master list of assets available for trade and data consumption from Alpaca.
+
+``` swift
+func assets(queryParameters: Asset.QueryParameters? = nil) -> AnyPublisher<[Asset], Error>
+```
+
+Assets are sorted by asset class, exchange and symbol.
+Some assets are only available for data consumption via Polygon, and are not tradable with Alpaca.
+These assets will be marked with the flag `tradable`=`false`.
+
+</dd>
+</dl>
+
+### `asset(symbol:)`
+
+<dl>
+<dt><code>canImport(Combine)</code></dt>
+<dd>
+
+Get an asset for the given symbol (or asset ID).
+
+``` swift
+func asset(symbol: String) -> AnyPublisher<Asset, Error>
+```
+
+</dd>
+</dl>
+
 ### `account(_:)`
 
 The account API serves important information related to an account, including account status,
@@ -345,4 +379,24 @@ Closes (liquidates) the account’s open position for the given `symbol`. Works 
 
 ``` swift
 @discardableResult public func closePosition(symbol: String, _ completion: @escaping (Result<Order, Error>) -> Void) -> Cancel
+```
+
+### `assets(queryParameters:_:)`
+
+The assets API serves as the master list of assets available for trade and data consumption from Alpaca.
+
+``` swift
+@discardableResult public func assets(queryParameters: Asset.QueryParameters? = nil, _ completion: @escaping (Result<[Asset], Error>) -> Void) -> Cancel
+```
+
+Assets are sorted by asset class, exchange and symbol.
+Some assets are only available for data consumption via Polygon, and are not tradable with Alpaca.
+These assets will be marked with the flag `tradable`=`false`.
+
+### `asset(symbol:_:)`
+
+Get an asset for the given symbol (or asset ID).
+
+``` swift
+@discardableResult public func asset(symbol: String, _ completion: @escaping (Result<Asset, Error>) -> Void) -> Cancel
 ```
