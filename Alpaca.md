@@ -262,6 +262,22 @@ func asset(symbol: String) -> AnyPublisher<Asset, Error>
 </dd>
 </dl>
 
+### `calendar(queryParameters:)`
+
+<dl>
+<dt><code>canImport(Combine)</code></dt>
+<dd>
+
+The calendar API serves the full list of market days from 1970 to 2029.
+It can also be queried by specifying a start and/or end time to narrow down the results.
+
+``` swift
+func calendar(queryParameters: Calendar.QueryParameters? = nil) -> AnyPublisher<[Calendar], Error>
+```
+
+</dd>
+</dl>
+
 ### `account(_:)`
 
 The account API serves important information related to an account, including account status,
@@ -399,4 +415,13 @@ Get an asset for the given symbol (or asset ID).
 
 ``` swift
 @discardableResult public func asset(symbol: String, _ completion: @escaping (Result<Asset, Error>) -> Void) -> Cancel
+```
+
+### `calendar(queryParameters:_:)`
+
+The calendar API serves the full list of market days from 1970 to 2029.
+It can also be queried by specifying a start and/or end time to narrow down the results.
+
+``` swift
+@discardableResult public func calendar(queryParameters: Calendar.QueryParameters? = nil, _ completion: @escaping (Result<[Calendar], Error>) -> Void) -> Cancel
 ```

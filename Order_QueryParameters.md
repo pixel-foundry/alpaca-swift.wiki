@@ -6,7 +6,7 @@ struct QueryParameters: QueryParameter, Hashable
 
 ## Inheritance
 
-`Hashable`, [`QueryParameter`](QueryParameter)
+`Hashable`, [`QueryParameter`](/QueryParameter)
 
 ## Initializers
 
