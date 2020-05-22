@@ -17,6 +17,7 @@
   - [Calendar](/Calendar)
   - [Calendar.QueryParameters](/Calendar.QueryParameters)
   - [Cancel](/Cancel)
+  - [Clock](/Clock)
   - [Currency](/Currency)
   - [Direction](/Direction)
   - [Exchange](/Exchange)

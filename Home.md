@@ -17,6 +17,7 @@
   - [AssetClass](/AssetClass)
   - [Exchange](/Exchange)
   - [Calendar](/Calendar)
+  - [Clock](/Clock)
   - [Order](/Order)
   - [OrderStatus](/OrderStatus):
     See [Alpaca’s docs](https://alpaca.markets/docs/trading-on-alpaca/orders/#order-lifecycle) for more details.

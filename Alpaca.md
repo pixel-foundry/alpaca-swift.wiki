@@ -84,6 +84,22 @@ var closeAllPositions: AnyPublisher<[PositionLiquidation], Error>
 </dd>
 </dl>
 
+### `clock`
+
+<dl>
+<dt><code>canImport(Combine)</code></dt>
+<dd>
+
+The clock API serves the current market timestamp, whether or not the market is currently open,
+as well as the times of the next market open and close.
+
+``` swift
+var clock: AnyPublisher<Clock, Error>
+```
+
+</dd>
+</dl>
+
 ### `api`
 
 ``` swift
@@ -424,4 +440,13 @@ It can also be queried by specifying a start and/or end time to narrow down the 
 
 ``` swift
 @discardableResult public func calendar(queryParameters: Calendar.QueryParameters? = nil, _ completion: @escaping (Result<[Calendar], Error>) -> Void) -> Cancel
+```
+
+### `clock(_:)`
+
+The clock API serves the current market timestamp, whether or not the market is currently open,
+as well as the times of the next market open and close.
+
+``` swift
+@discardableResult public func clock(_ completion: @escaping (Result<Clock, Error>) -> Void) -> Cancel
 ```
